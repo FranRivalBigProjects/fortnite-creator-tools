@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let p=+plays.value,r=+rate.value;if(!p||!r){res.innerText='Enter values';return;}res.innerText=`Revenue: $${(p*r).toFixed(2)}`;}

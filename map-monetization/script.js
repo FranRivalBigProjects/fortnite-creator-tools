@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let p=+players.value,e=+engagement.value;if(!p||!e){res.innerText='Enter values';return;}res.innerText=`Estimated: $${(p*e*0.01).toFixed(2)}`;}

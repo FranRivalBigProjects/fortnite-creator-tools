@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let x=+xp.value,t=+time.value;if(!x||!t){res.innerText='Enter values';return;}res.innerText=`XP/hour: ${(x/t).toFixed(2)}`;}

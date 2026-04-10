@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let p=+players.value,m=+minutes.value;if(!p||!m){res.innerText='Enter values';return;}res.innerText=`Score: ${(p*m/1000).toFixed(2)}`;}
